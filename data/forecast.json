@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T14:47:08Z",
-  "generated_at_pt": "2026-12-17 07:47 PT",
+  "generated_at_utc": "2026-12-18T14:34:18Z",
+  "generated_at_pt": "2026-12-18 07:34 PT",
   "source": "Open-Meteo (api.open-meteo.com), WMO weather codes",
   "locations": {
     "woodinville": {
@@ -12,35 +12,35 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-17",
-          "dow": "Thu",
-          "hi": 48,
-          "lo": 42,
-          "precip": 75,
-          "code": 63,
-          "condition": "Rain",
-          "category": "rain",
-          "wind_mph": 16
-        },
-        {
           "date": "2026-12-18",
           "dow": "Fri",
-          "hi": 48,
-          "lo": 42,
-          "precip": 77,
-          "code": 61,
-          "condition": "Light rain",
+          "hi": 49,
+          "lo": 39,
+          "precip": 92,
+          "code": 65,
+          "condition": "Heavy rain",
           "category": "rain",
-          "wind_mph": 15
+          "wind_mph": 13
         },
         {
           "date": "2026-12-19",
           "dow": "Sat",
-          "hi": 42,
+          "hi": 39,
           "lo": 35,
-          "precip": 84,
-          "code": 80,
-          "condition": "Rain showers",
+          "precip": 66,
+          "code": 71,
+          "condition": "Light snow",
+          "category": "snow",
+          "wind_mph": 5
+        },
+        {
+          "date": "2026-12-20",
+          "dow": "Sun",
+          "hi": 36,
+          "lo": 31,
+          "precip": 58,
+          "code": 51,
+          "condition": "Light drizzle",
           "category": "rain",
           "wind_mph": 7
         }
@@ -56,35 +56,35 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-17",
-          "dow": "Thu",
-          "hi": 37,
-          "lo": 29,
-          "precip": 59,
-          "code": 73,
-          "condition": "Snow",
-          "category": "snow",
-          "wind_mph": 7
-        },
-        {
           "date": "2026-12-18",
           "dow": "Fri",
-          "hi": 40,
+          "hi": 43,
           "lo": 33,
-          "precip": 90,
+          "precip": 91,
           "code": 61,
           "condition": "Light rain",
           "category": "rain",
-          "wind_mph": 16
+          "wind_mph": 14
         },
         {
           "date": "2026-12-19",
           "dow": "Sat",
-          "hi": 37,
-          "lo": 31,
-          "precip": 75,
+          "hi": 35,
+          "lo": 29,
+          "precip": 88,
           "code": 73,
           "condition": "Snow",
+          "category": "snow",
+          "wind_mph": 8
+        },
+        {
+          "date": "2026-12-20",
+          "dow": "Sun",
+          "hi": 31,
+          "lo": 24,
+          "precip": 66,
+          "code": 75,
+          "condition": "Heavy snow",
           "category": "snow",
           "wind_mph": 10
         }
@@ -100,37 +100,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-17",
-          "dow": "Thu",
-          "hi": 49,
-          "lo": 44,
-          "precip": 90,
-          "code": 63,
-          "condition": "Rain",
-          "category": "rain",
-          "wind_mph": 14
-        },
-        {
           "date": "2026-12-18",
           "dow": "Fri",
-          "hi": 47,
+          "hi": 50,
           "lo": 41,
-          "precip": 100,
-          "code": 63,
-          "condition": "Rain",
-          "category": "rain",
-          "wind_mph": 11
+          "precip": 99,
+          "code": 75,
+          "condition": "Heavy snow",
+          "category": "snow",
+          "wind_mph": 12
         },
         {
           "date": "2026-12-19",
           "dow": "Sat",
-          "hi": 42,
-          "lo": 34,
-          "precip": 93,
-          "code": 73,
-          "condition": "Snow",
+          "hi": 41,
+          "lo": 35,
+          "precip": 88,
+          "code": 75,
+          "condition": "Heavy snow",
           "category": "snow",
-          "wind_mph": 10
+          "wind_mph": 7
+        },
+        {
+          "date": "2026-12-20",
+          "dow": "Sun",
+          "hi": 36,
+          "lo": 28,
+          "precip": 68,
+          "code": 71,
+          "condition": "Light snow",
+          "category": "snow",
+          "wind_mph": 5
         }
       ],
       "utc_offset_seconds": -28800
@@ -144,37 +144,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-17",
-          "dow": "Thu",
-          "hi": 44,
-          "lo": 39,
-          "precip": 91,
-          "code": 63,
-          "condition": "Rain",
-          "category": "rain",
-          "wind_mph": 9
-        },
-        {
           "date": "2026-12-18",
           "dow": "Fri",
-          "hi": 42,
-          "lo": 35,
+          "hi": 43,
+          "lo": 34,
           "precip": 100,
           "code": 63,
           "condition": "Rain",
           "category": "rain",
-          "wind_mph": 8
+          "wind_mph": 10
         },
         {
           "date": "2026-12-19",
           "dow": "Sat",
-          "hi": 38,
-          "lo": 26,
+          "hi": 37,
+          "lo": 32,
           "precip": 100,
-          "code": 81,
-          "condition": "Rain showers",
-          "category": "rain",
-          "wind_mph": 6
+          "code": 73,
+          "condition": "Snow",
+          "category": "snow",
+          "wind_mph": 5
+        },
+        {
+          "date": "2026-12-20",
+          "dow": "Sun",
+          "hi": 34,
+          "lo": 21,
+          "precip": 75,
+          "code": 73,
+          "condition": "Snow",
+          "category": "snow",
+          "wind_mph": 5
         }
       ],
       "utc_offset_seconds": -28800
@@ -188,37 +188,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-17",
-          "dow": "Thu",
-          "hi": 39,
-          "lo": 33,
-          "precip": 85,
-          "code": 63,
-          "condition": "Rain",
-          "category": "rain",
-          "wind_mph": 8
-        },
-        {
           "date": "2026-12-18",
           "dow": "Fri",
-          "hi": 39,
-          "lo": 34,
-          "precip": 92,
-          "code": 61,
-          "condition": "Light rain",
+          "hi": 41,
+          "lo": 35,
+          "precip": 88,
+          "code": 55,
+          "condition": "Heavy drizzle",
           "category": "rain",
-          "wind_mph": 11
+          "wind_mph": 9
         },
         {
           "date": "2026-12-19",
           "dow": "Sat",
-          "hi": 40,
-          "lo": 34,
-          "precip": 92,
+          "hi": 39,
+          "lo": 32,
+          "precip": 91,
           "code": 61,
           "condition": "Light rain",
           "category": "rain",
           "wind_mph": 9
+        },
+        {
+          "date": "2026-12-20",
+          "dow": "Sun",
+          "hi": 34,
+          "lo": 30,
+          "precip": 91,
+          "code": 75,
+          "condition": "Heavy snow",
+          "category": "snow",
+          "wind_mph": 5
         }
       ],
       "utc_offset_seconds": -28800
@@ -232,37 +232,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-17",
-          "dow": "Thu",
-          "hi": 50,
-          "lo": 36,
-          "precip": 11,
-          "code": 3,
-          "condition": "Overcast",
-          "category": "cloud",
-          "wind_mph": 10
-        },
-        {
           "date": "2026-12-18",
           "dow": "Fri",
-          "hi": 54,
-          "lo": 44,
+          "hi": 55,
+          "lo": 42,
           "precip": 51,
           "code": 51,
           "condition": "Light drizzle",
           "category": "rain",
-          "wind_mph": 15
+          "wind_mph": 21
         },
         {
           "date": "2026-12-19",
           "dow": "Sat",
-          "hi": 48,
-          "lo": 44,
-          "precip": 68,
-          "code": 53,
-          "condition": "Drizzle",
+          "hi": 52,
+          "lo": 43,
+          "precip": 79,
+          "code": 51,
+          "condition": "Light drizzle",
           "category": "rain",
-          "wind_mph": 13
+          "wind_mph": 6
+        },
+        {
+          "date": "2026-12-20",
+          "dow": "Sun",
+          "hi": 51,
+          "lo": 44,
+          "precip": 82,
+          "code": 61,
+          "condition": "Light rain",
+          "category": "rain",
+          "wind_mph": 12
         }
       ],
       "utc_offset_seconds": -25200
@@ -276,37 +276,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-17",
-          "dow": "Thu",
-          "hi": 50,
-          "lo": 37,
-          "precip": 11,
-          "code": 3,
-          "condition": "Overcast",
-          "category": "cloud",
-          "wind_mph": 10
-        },
-        {
           "date": "2026-12-18",
           "dow": "Fri",
-          "hi": 46,
-          "lo": 43,
-          "precip": 59,
-          "code": 61,
-          "condition": "Light rain",
+          "hi": 47,
+          "lo": 45,
+          "precip": 60,
+          "code": 63,
+          "condition": "Rain",
           "category": "rain",
-          "wind_mph": 11
+          "wind_mph": 12
         },
         {
           "date": "2026-12-19",
           "dow": "Sat",
-          "hi": 49,
-          "lo": 39,
-          "precip": 82,
-          "code": 81,
-          "condition": "Rain showers",
-          "category": "rain",
-          "wind_mph": 11
+          "hi": 46,
+          "lo": 36,
+          "precip": 90,
+          "code": 71,
+          "condition": "Light snow",
+          "category": "snow",
+          "wind_mph": 7
+        },
+        {
+          "date": "2026-12-20",
+          "dow": "Sun",
+          "hi": 36,
+          "lo": 30,
+          "precip": 85,
+          "code": 75,
+          "condition": "Heavy snow",
+          "category": "snow",
+          "wind_mph": 9
         }
       ],
       "utc_offset_seconds": -28800
@@ -320,37 +320,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-17",
-          "dow": "Thu",
-          "hi": 42,
-          "lo": 29,
-          "precip": 67,
-          "code": 63,
-          "condition": "Rain",
-          "category": "rain",
-          "wind_mph": 13
-        },
-        {
           "date": "2026-12-18",
           "dow": "Fri",
-          "hi": 38,
-          "lo": 31,
-          "precip": 0,
+          "hi": 42,
+          "lo": 32,
+          "precip": 1,
           "code": 45,
           "condition": "Fog",
           "category": "cloud",
-          "wind_mph": 8
+          "wind_mph": 6
         },
         {
           "date": "2026-12-19",
           "dow": "Sat",
-          "hi": 42,
-          "lo": 27,
+          "hi": 38,
+          "lo": 30,
+          "precip": 1,
+          "code": 3,
+          "condition": "Overcast",
+          "category": "cloud",
+          "wind_mph": 12
+        },
+        {
+          "date": "2026-12-20",
+          "dow": "Sun",
+          "hi": 52,
+          "lo": 32,
           "precip": 0,
           "code": 3,
           "condition": "Overcast",
           "category": "cloud",
-          "wind_mph": 9
+          "wind_mph": 5
         }
       ],
       "utc_offset_seconds": -18000

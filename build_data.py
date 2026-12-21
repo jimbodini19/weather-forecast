@@ -5,7 +5,8 @@ Runs on GitHub Actions, where the live API is reachable. The Cowork sandbox
 cannot reach api.open-meteo.com, but it CAN git-clone this repo, so the daily
 Cowork task reads this file instead of fetching weather directly. Stdlib only.
 """
-import json, datetime, urllib.request, urllib.error
+import json, datetime, time, urllib.request, urllib.error
+from zoneinfo import ZoneInfo
 
 LOCATIONS = [
     {"id": "woodinville", "name": "Woodinville, WA", "sub": "Home outdoor / scouting / general", "lat": 47.7462, "lon": -122.1119, "home": True},
@@ -42,8 +43,16 @@ def fetch(loc):
         "&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=auto&forecast_days=4"
     ) % (loc["lat"], loc["lon"])
     req = urllib.request.Request(url, headers={"User-Agent": "weather-forecast-bot/1.0 (github.com/jimbodini19)"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    # Retry: single SSL handshake timeouts on the runner were dropping a location.
+    last = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except Exception as e:
+            last = e
+            time.sleep(5 * (attempt + 1))
+    raise last
 
 def build_location(loc):
     out = {"name": loc["name"], "sub": loc["sub"], "lat": loc["lat"], "lon": loc["lon"], "home": loc.get("home", False)}
@@ -77,7 +86,7 @@ def build_location(loc):
 
 def main():
     now = datetime.datetime.now(datetime.timezone.utc)
-    pt = now.astimezone(datetime.timezone(datetime.timedelta(hours=-7)))
+    pt = now.astimezone(ZoneInfo("America/Los_Angeles"))
     locs = {loc["id"]: build_location(loc) for loc in LOCATIONS}
     doc = {
         "generated_at_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"),

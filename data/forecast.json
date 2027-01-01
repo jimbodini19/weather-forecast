@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T15:54:14Z",
-  "generated_at_pt": "2026-12-31 07:54 PT",
+  "generated_at_utc": "2027-01-01T16:15:44Z",
+  "generated_at_pt": "2027-01-01 08:15 PT",
   "source": "Open-Meteo (api.open-meteo.com), WMO weather codes",
   "locations": {
     "woodinville": {
@@ -12,37 +12,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-31",
-          "dow": "Thu",
-          "hi": 47,
-          "lo": 37,
-          "precip": 15,
-          "code": 51,
-          "condition": "Light drizzle",
-          "category": "rain",
-          "wind_mph": 7
-        },
-        {
           "date": "2027-01-01",
           "dow": "Fri",
-          "hi": 44,
+          "hi": 48,
+          "lo": 36,
+          "precip": 6,
+          "code": 3,
+          "condition": "Overcast",
+          "category": "cloud",
+          "wind_mph": 6
+        },
+        {
+          "date": "2027-01-02",
+          "dow": "Sat",
+          "hi": 43,
           "lo": 35,
           "precip": 8,
           "code": 3,
           "condition": "Overcast",
           "category": "cloud",
-          "wind_mph": 5
+          "wind_mph": 6
         },
         {
-          "date": "2027-01-02",
-          "dow": "Sat",
-          "hi": 42,
-          "lo": 32,
-          "precip": 95,
-          "code": 51,
-          "condition": "Light drizzle",
-          "category": "rain",
-          "wind_mph": 4
+          "date": "2027-01-03",
+          "dow": "Sun",
+          "hi": 44,
+          "lo": 34,
+          "precip": 100,
+          "code": 71,
+          "condition": "Light snow",
+          "category": "snow",
+          "wind_mph": 12
         }
       ],
       "utc_offset_seconds": -28800
@@ -56,37 +56,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-31",
-          "dow": "Thu",
-          "hi": 37,
-          "lo": 26,
-          "precip": 6,
-          "code": 45,
-          "condition": "Fog",
-          "category": "cloud",
-          "wind_mph": 10
-        },
-        {
           "date": "2027-01-01",
           "dow": "Fri",
           "hi": 35,
-          "lo": 23,
-          "precip": 3,
-          "code": 3,
-          "condition": "Overcast",
+          "lo": 26,
+          "precip": 1,
+          "code": 45,
+          "condition": "Fog",
           "category": "cloud",
-          "wind_mph": 7
+          "wind_mph": 11
         },
         {
           "date": "2027-01-02",
           "dow": "Sat",
-          "hi": 35,
-          "lo": 20,
-          "precip": 72,
-          "code": 73,
-          "condition": "Snow",
+          "hi": 37,
+          "lo": 23,
+          "precip": 1,
+          "code": 3,
+          "condition": "Overcast",
+          "category": "cloud",
+          "wind_mph": 12
+        },
+        {
+          "date": "2027-01-03",
+          "dow": "Sun",
+          "hi": 33,
+          "lo": 17,
+          "precip": 100,
+          "code": 75,
+          "condition": "Heavy snow",
           "category": "snow",
-          "wind_mph": 6
+          "wind_mph": 11
         }
       ],
       "utc_offset_seconds": -28800
@@ -100,22 +100,11 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-31",
-          "dow": "Thu",
-          "hi": 49,
-          "lo": 38,
-          "precip": 12,
-          "code": 53,
-          "condition": "Drizzle",
-          "category": "rain",
-          "wind_mph": 7
-        },
-        {
           "date": "2027-01-01",
           "dow": "Fri",
           "hi": 48,
-          "lo": 36,
-          "precip": 8,
+          "lo": 38,
+          "precip": 3,
           "code": 3,
           "condition": "Overcast",
           "category": "cloud",
@@ -124,13 +113,24 @@
         {
           "date": "2027-01-02",
           "dow": "Sat",
-          "hi": 44,
-          "lo": 32,
-          "precip": 71,
-          "code": 51,
-          "condition": "Light drizzle",
-          "category": "rain",
+          "hi": 45,
+          "lo": 35,
+          "precip": 9,
+          "code": 3,
+          "condition": "Overcast",
+          "category": "cloud",
           "wind_mph": 8
+        },
+        {
+          "date": "2027-01-03",
+          "dow": "Sun",
+          "hi": 43,
+          "lo": 35,
+          "precip": 100,
+          "code": 53,
+          "condition": "Drizzle",
+          "category": "rain",
+          "wind_mph": 13
         }
       ],
       "utc_offset_seconds": -28800
@@ -144,37 +144,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-31",
-          "dow": "Thu",
-          "hi": 47,
-          "lo": 37,
-          "precip": 10,
-          "code": 45,
-          "condition": "Fog",
-          "category": "cloud",
-          "wind_mph": 6
-        },
-        {
           "date": "2027-01-01",
           "dow": "Fri",
-          "hi": 46,
+          "hi": 48,
           "lo": 36,
-          "precip": 6,
-          "code": 3,
-          "condition": "Overcast",
-          "category": "cloud",
-          "wind_mph": 5
-        },
-        {
-          "date": "2027-01-02",
-          "dow": "Sat",
-          "hi": 40,
-          "lo": 22,
-          "precip": 59,
+          "precip": 3,
           "code": 3,
           "condition": "Overcast",
           "category": "cloud",
           "wind_mph": 7
+        },
+        {
+          "date": "2027-01-02",
+          "dow": "Sat",
+          "hi": 43,
+          "lo": 34,
+          "precip": 6,
+          "code": 3,
+          "condition": "Overcast",
+          "category": "cloud",
+          "wind_mph": 6
+        },
+        {
+          "date": "2027-01-03",
+          "dow": "Sun",
+          "hi": 40,
+          "lo": 24,
+          "precip": 98,
+          "code": 53,
+          "condition": "Drizzle",
+          "category": "rain",
+          "wind_mph": 8
         }
       ],
       "utc_offset_seconds": -28800
@@ -188,37 +188,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-31",
-          "dow": "Thu",
-          "hi": 41,
-          "lo": 30,
-          "precip": 22,
-          "code": 3,
-          "condition": "Overcast",
-          "category": "cloud",
-          "wind_mph": 9
-        },
-        {
           "date": "2027-01-01",
           "dow": "Fri",
-          "hi": 39,
+          "hi": 41,
           "lo": 30,
-          "precip": 100,
-          "code": 51,
-          "condition": "Light drizzle",
-          "category": "rain",
+          "precip": 19,
+          "code": 45,
+          "condition": "Fog",
+          "category": "cloud",
           "wind_mph": 7
         },
         {
           "date": "2027-01-02",
           "dow": "Sat",
-          "hi": 35,
+          "hi": 37,
+          "lo": 24,
+          "precip": 81,
+          "code": 61,
+          "condition": "Light rain",
+          "category": "rain",
+          "wind_mph": 7
+        },
+        {
+          "date": "2027-01-03",
+          "dow": "Sun",
+          "hi": 34,
           "lo": 14,
-          "precip": 98,
+          "precip": 71,
           "code": 73,
           "condition": "Snow",
           "category": "snow",
-          "wind_mph": 6
+          "wind_mph": 5
         }
       ],
       "utc_offset_seconds": -28800
@@ -232,37 +232,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-31",
-          "dow": "Thu",
-          "hi": 49,
-          "lo": 36,
-          "precip": 20,
-          "code": 3,
-          "condition": "Overcast",
-          "category": "cloud",
-          "wind_mph": 15
-        },
-        {
           "date": "2027-01-01",
           "dow": "Fri",
-          "hi": 48,
-          "lo": 38,
-          "precip": 83,
-          "code": 61,
-          "condition": "Light rain",
+          "hi": 38,
+          "lo": 31,
+          "precip": 40,
+          "code": 51,
+          "condition": "Light drizzle",
           "category": "rain",
-          "wind_mph": 9
+          "wind_mph": 8
         },
         {
           "date": "2027-01-02",
           "dow": "Sat",
-          "hi": 39,
-          "lo": 32,
-          "precip": 100,
-          "code": 55,
-          "condition": "Heavy drizzle",
+          "hi": 38,
+          "lo": 29,
+          "precip": 82,
+          "code": 61,
+          "condition": "Light rain",
           "category": "rain",
-          "wind_mph": 8
+          "wind_mph": 7
+        },
+        {
+          "date": "2027-01-03",
+          "dow": "Sun",
+          "hi": 40,
+          "lo": 25,
+          "precip": 41,
+          "code": 51,
+          "condition": "Light drizzle",
+          "category": "rain",
+          "wind_mph": 11
         }
       ],
       "utc_offset_seconds": -25200
@@ -276,37 +276,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-31",
-          "dow": "Thu",
-          "hi": 52,
-          "lo": 36,
-          "precip": 34,
-          "code": 53,
-          "condition": "Drizzle",
-          "category": "rain",
-          "wind_mph": 18
-        },
-        {
           "date": "2027-01-01",
           "dow": "Fri",
-          "hi": 45,
-          "lo": 35,
-          "precip": 7,
+          "hi": 39,
+          "lo": 28,
+          "precip": 10,
           "code": 45,
           "condition": "Fog",
           "category": "cloud",
-          "wind_mph": 6
+          "wind_mph": 7
         },
         {
           "date": "2027-01-02",
           "dow": "Sat",
-          "hi": 42,
+          "hi": 45,
           "lo": 34,
-          "precip": 24,
+          "precip": 33,
           "code": 71,
           "condition": "Light snow",
           "category": "snow",
-          "wind_mph": 7
+          "wind_mph": 9
+        },
+        {
+          "date": "2027-01-03",
+          "dow": "Sun",
+          "hi": 44,
+          "lo": 32,
+          "precip": 100,
+          "code": 75,
+          "condition": "Heavy snow",
+          "category": "snow",
+          "wind_mph": 9
         }
       ],
       "utc_offset_seconds": -28800
@@ -320,37 +320,37 @@
       "ok": true,
       "days": [
         {
-          "date": "2026-12-31",
-          "dow": "Thu",
-          "hi": 48,
-          "lo": 19,
-          "precip": 0,
-          "code": 2,
-          "condition": "Partly cloudy",
-          "category": "cloud",
-          "wind_mph": 5
-        },
-        {
           "date": "2027-01-01",
           "dow": "Fri",
-          "hi": 51,
-          "lo": 32,
+          "hi": 53,
+          "lo": 27,
           "precip": 2,
           "code": 3,
           "condition": "Overcast",
           "category": "cloud",
-          "wind_mph": 7
+          "wind_mph": 6
         },
         {
           "date": "2027-01-02",
           "dow": "Sat",
-          "hi": 50,
-          "lo": 42,
-          "precip": 20,
-          "code": 53,
-          "condition": "Drizzle",
-          "category": "rain",
-          "wind_mph": 4
+          "hi": 53,
+          "lo": 39,
+          "precip": 4,
+          "code": 3,
+          "condition": "Overcast",
+          "category": "cloud",
+          "wind_mph": 6
+        },
+        {
+          "date": "2027-01-03",
+          "dow": "Sun",
+          "hi": 53,
+          "lo": 36,
+          "precip": 0,
+          "code": 3,
+          "condition": "Overcast",
+          "category": "cloud",
+          "wind_mph": 10
         }
       ],
       "utc_offset_seconds": -18000
